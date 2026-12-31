@@ -39,4 +39,4 @@ Your resume, answers and recordings stay on your Mac. There's no account. [Read 
 - The panel's vote is practice, not a prediction.
 - Windows is coming. [Leave your email](https://karthiksaraf.dev/prepd#get) to hear when.
 
-This repo holds the download. The code is private for now. Made by [Karthik Saraf](https://karthiksaraf.dev).
+This repo holds the download. [The code is here](https://github.com/Karthik2920/prepd). Made by [Karthik Saraf](https://karthiksaraf.dev).
